@@ -70,7 +70,7 @@ def main():
                 tokens = input("Числа через пробел: ").split()
                 result = average([parse_number(token) for token in tokens])
             else:
-                print("Неизвестный пункт меню.")
+                print("Неизвестный пункт меню. Выберете от 0 до 5.")
                 continue
         except ValueError as error:
             print(f"Ошибка: {error}")
