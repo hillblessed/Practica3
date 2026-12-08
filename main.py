@@ -58,9 +58,9 @@ def main():
         print(MENU)
         choice = input("Пункт меню: ").strip()
         if choice == "0":
-            print("Выход.")
+            print("Завершение работы калькулятора...")
 
-            
+
             return
 
         try:
