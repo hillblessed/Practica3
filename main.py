@@ -37,7 +37,7 @@ def parse_number(text):
 
 MENU = (
     "1. Сложение  2. Вычитание  3. Умножение\n"
-    "4. Деление  5. Среднее  0. Выход"
+    "4. Деление  5. Среднее 6. Помощь 0. Выход"
 )
 BINARY_OPERATIONS = {
     "1": add,
@@ -62,7 +62,9 @@ def main():
 
 
             return
-
+        if choice == "6":
+            print("Справка: 1–4 — арифметические действия; 5 — среднее; 6 — справка; 0 — выход.")
+            continue
         try:
             if choice in BINARY_OPERATIONS:
                 result = BINARY_OPERATIONS[choice](*read_operands())
@@ -70,7 +72,7 @@ def main():
                 tokens = input("Числа через пробел: ").split()
                 result = average([parse_number(token) for token in tokens])
             else:
-                print("Неизвестный пункт меню. Выберете от 0 до 5.")
+                print("Неизвестный пункт меню. Выберете от 0 до 6.")
                 continue
         except ValueError as error:
             print(f"Ошибка: {error}")
