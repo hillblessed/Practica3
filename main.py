@@ -29,9 +29,9 @@ def parse_number(text):
     try:
         value = float(text)
     except ValueError:
-        raise ValueError("Введите корректное число.") from None
+        raise ValueError("Введите корректное число. Для дробей используйте точку, например 2.5.") from None
     if not math.isfinite(value):
-        raise ValueError("Введите корректное число.")
+        raise ValueError("Введите корректное число. Для дробей используйте точку, например 2.5.")
     return value
 
 
