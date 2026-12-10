@@ -1,0 +1,10 @@
+title: Консольный калькулятор
+description: Документация учебного проекта
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
