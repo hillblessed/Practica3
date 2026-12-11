@@ -1,0 +1,8 @@
+name: Консольный калькулятор
+version: "1.0"
+developer: hill
+features:
+  - Сложение
+  - Деление
+  - Вычисление среднего
+debug: false

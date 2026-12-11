@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>Консольный калькулятор</name>
+  <version>1.0</version>
+  <developer>hill</developer>
+  <features>
+    <feature>Сложение</feature>
+    <feature>Деление</feature>
+    <feature>Вычисление среднего</feature>
+  </features>
+  <debug>false</debug>
+</project>

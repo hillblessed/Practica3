@@ -1,0 +1,8 @@
+name: student-calculator
+
+services:
+  app:
+    build: .
+    image: student-python-app:1.0
+    stdin_open: true
+    tty: true
