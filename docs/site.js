@@ -1,3 +1,28 @@
+const themeToggle = document.querySelector('.theme-toggle');
+const themeKey = 'practica3-theme';
+
+function showTheme(dark) {
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  themeToggle.setAttribute('aria-pressed', String(dark));
+}
+
+try {
+  showTheme(localStorage.getItem(themeKey) === 'dark');
+} catch {
+  showTheme(false);
+}
+
+themeToggle.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  showTheme(dark);
+  try {
+    localStorage.setItem(themeKey, dark ? 'dark' : 'light');
+  } catch {
+    // Theme switching remains available when the browser blocks storage.
+  }
+});
+themeToggle.hidden = false;
+
 const examples = {
   average: {
     title: 'Среднее арифметическое',
