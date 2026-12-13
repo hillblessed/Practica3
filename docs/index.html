@@ -98,6 +98,23 @@
         <img src="images/program-example.png" alt="Реальный вывод калькулятора после сложения 2 и 3. Результат 5.0." loading="lazy" decoding="async">
       </div>
     </section>
+    <section>
+      <h2>Проверка вывода комментария</h2>
+      <label for="audit-comment">Комментарий</label>
+      <textarea id="audit-comment"></textarea>
+      <button id="audit-show-comment" type="button">Показать</button>
+      <p id="audit-comment-output"></p>
+    </section>
+
+    <script>
+      const auditComment = document.querySelector('#audit-comment');
+      const auditOutput = document.querySelector('#audit-comment-output');
+      const auditButton = document.querySelector('#audit-show-comment');
+
+      auditButton.addEventListener('click', () => {
+        auditOutput.textContent = auditComment.value;
+      });
+    </script>
   </main>
 
   <footer class="wrap footer">
